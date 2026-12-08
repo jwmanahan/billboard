@@ -1,52 +1,52 @@
-rankings = [ # 2026-11-24
+rankings = [ # 2026-12-01
     "Choosin' Texas"
     , 'Boston'
-    , 'Jaded'
     , "Last Thing You Need"
+    , 'Jaded'
     , "Been By Now"
-    , 'Loving Life Again'
     , 'Be Her'
+    , 'Loving Life Again'
     , "Lies"
     , "I Can't Love You Anymore"
     , "Take Me Back (Leave Me There)"
-    , "Phone, Keys, Wallet"
     , 'Rethink Some Things'
-    , "Get To Drinkin'"
-    , 'Empty Words'
+    , "Phone, Keys, Wallet"
     , 'Think As You Drunk'
+    , 'Empty Words'
     , "Something To Lose"
     , 'Painted You Pretty'
     , 'Say So'
-    , 'I Knew It, I Knew You'
+    , "Just A Woman"
     , 'Cowgirl' # Shaboozey
-    , "Here Then We're Gone"
+    , 'I Knew It, I Knew You'
     , "Snakeskin Boots"
     , 'Hands Up'
-    , "Pouring"
-    , 'String By'
-    , 'Bet On That'
     , "Anytime Soon"
+    , 'String By'
     , "Water At A Wedding"
+    , "Pouring"
+    , 'Bet On That'
     , "Worth Your Wild"
-    , "Kid Myself"
-    , 'Medicine'
-    , "What You Want"
-    , "Dying In This House"
+    , "Here Then We're Gone"
     , "Kinda Love It"
-    , "Be There In A Minute"
+    , 'Medicine'
     , "Who Told You That"
-    , "Horseback"
+    , "What You Want"
+    , "Be There In A Minute"
     , "Mess"
-    , "Torn"
+    , "Horseback"
     , "Move On"
+    , "Dying In This House"
+    , "I'm A Song"
+    , "Stand By Me (Live At The Print Shop)"
     , "Killin' Me"
-    , "Lodi When"
-    , "You For Me (Smoky Mountain Demo)"
     , "Let Him In Anyway"
-    , "If I Don't Leave I'm Gonna Stay"
+    , "You For Me (Smoky Mountain Demo)"
+    , "Losing Hand"
     , "Workin' Man"
+    , "Lodi When"
     , "Overrated"
-    , "That's Just Me"
-    , "Thoughts Of You"
+    , "If I Don't Leave I'm Gonna Stay"
     , "Remember Me That Way"
+    , "That's Just Me"
 ]

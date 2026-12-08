@@ -731,5 +731,10 @@ song_to_artist_pk,song_id,artist_id,relationship_type,relationship_conjunction,r
 584-Lead artist-,584,115,Lead artist,,,2026-11-26
 585-Lead artist-,585,46,Lead artist,,,2026-11-26
 586-Lead artist-,586,176,Lead artist,,,2026-11-26
-586-Featured artist-1,586,61,Featured artist,,1,2026-11-26
+586-Featured artist-1,586,61,Featured artist,,1.0,2026-11-26
 587-Lead artist-,587,69,Lead artist,,,2026-11-26
+588-Lead artist-,588,11,Lead artist,,,2026-12-07
+589-Lead artist-,589,177,Lead artist,,,2026-12-07
+589-Featured artist-1,589,12,Featured artist,,1,2026-12-07
+590-Lead artist-,590,177,Lead artist,,,2026-12-07
+591-Lead artist-,591,20,Lead artist,,,2026-12-07
